@@ -35,6 +35,22 @@ async function copyTile(req, url) {
     `&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&FORMAT=image/png&TRANSPARENT=TRUE&BBOX=${bbox}`);
 }
 
+// InfoSpot's copy of the Spanish imagery of 16 reservoirs (tools/es_copy.py): inside the boxes of
+// es_copy.json (test build only, empty elsewhere) an IGN tile is asked from the bucket first.
+importScripts("es-tile.js");
+let esCfg;
+function esConfig() {
+  return (esCfg ??= fetch(new URL("data/es_copy.json", self.registration.scope)).then((r) => (r.ok ? r.json() : null)).catch(() => null));
+}
+async function ignTile(req, url) {
+  const t = esTile(url.href, await esConfig());
+  if (t) {
+    const res = await fetch(`https://${COPY.host}/es/${t.source}/${t.z}/${t.x}/${t.y}.jpg`).catch(() => null);
+    if (res && res.ok) return res;
+  }
+  return fetch(req);
+}
+
 self.addEventListener("install", () => self.skipWaiting());
 // Earlier builds' copies of this base go, and the ones named before the bases had their own: their
 // hashed files are never asked again.
@@ -48,7 +64,7 @@ self.addEventListener("fetch", (e) => {
   if (req.method !== "GET") return;
   const url = new URL(req.url);
   if (TILE_HOSTS.includes(url.hostname) || (url.hostname === COPY.host && url.pathname.startsWith(COPY.path))) {
-    e.respondWith(caches.open(TILES).then((c) => c.match(req, { ignoreVary: true })).then((hit) => hit ?? (url.hostname === COPY.host ? copyTile(req, url) : fetch(req))));
+    e.respondWith(caches.open(TILES).then((c) => c.match(req, { ignoreVary: true })).then((hit) => hit ?? (url.hostname === COPY.host ? copyTile(req, url) : url.hostname === "www.ign.es" ? ignTile(req, url) : fetch(req))));
   } else if (url.origin === location.origin || url.hostname === "api.open-meteo.com") {
     // Hashed file names never change: the cache first. Pages and data: the network first.
     e.respondWith(url.pathname.includes("/assets/") ? cacheFirst(req) : networkFirst(req));
