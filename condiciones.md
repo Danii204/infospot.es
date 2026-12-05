@@ -77,7 +77,7 @@ Legal.
   recortada y recomprimida. Imagen de satélite de Portugal de lejos: «Sentinel-2 cloudless -
   https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016)», CC BY
   4.0.
-- Contornos de los embalses: © colaboradores de OpenStreetMap, Open Database License (ODbL) 1.0
+- Contornos de los embalses y nombres de municipio de algunos: © colaboradores de OpenStreetMap, Open Database License (ODbL) 1.0
   (https://opendatacommons.org/licenses/odbl/1-0/). El fichero de contornos que InfoSpot obtiene de
   ellos es una base de datos bajo la ODbL, disponible en
   https://infospot.es/app/data/reservoir_outlines.json; los mapas de profundidad solo lo usan para

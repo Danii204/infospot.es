@@ -7,10 +7,30 @@ title: What's new in InfoSpot
 
 Los cambios de cada versión, en inglés. The changes in each version of the app.
 
+## Unreleased
+
+- App and website: 33 more reservoirs of Spain (89 in all), promoted from the test build: Riaño, La Baells, Boadella, Cuerda del Pozo, Mediano, El Grado, Cenajo, Fuensanta, Camarillas, Yesa, Santa Ana, Talave, Bolarque, Sant Pons, La Tranquera, Canelles, Barasona, Itoiz, Peñarroya, Torre de Abrahán, Gasset, El Vicario, Vega del Jabalón, Navalcán, Terradets, Tremp-Talarn, Salime, Barrios de Luna, Rosarito, Castrejón, Finisterre, Urkulu and Cedillo. Level and history since 1988; no depth map. Database version 13 adds them to installed apps. The Portuguese candidates stay on trial.
+- Website, test build: the Portuguese trial reservoirs read the DGT photos from InfoSpot's copy (`mapas.infospot.es`) first, falling back to the DGT's WMS; `tools/portugal_ortho.py --ids` and `tools/r2_upload.sh ortho-trial` copy only their tiles. `tile_mirror.tiles_near` is much faster on big outlines (same result).
+- Website, test build: the Spanish imagery (orthophoto, IGN base, MTN and the historical photos) of 16 main reservoirs is read from InfoSpot's own copy (`mapas.infospot.es`) first, and from the IGN when the copy lacks a tile (`tools/es_copy.py`).
+- Website, test build: a **Currents (approximate)** switch in Layers, under the depth, with arrows from the rivers that flow in towards the dam in four relative classes (backwater, weak, medium, strong). Qualitative: no wind, no flow data, no speed. 22 of the 56 reservoirs so far (`tools/currents.py`, inflows from OpenStreetMap, ODbL).
+- App: the reservoir screen has **Show on map** and **Directions** buttons under its figures, as on the website. Directions opens the maps app at the dam, like the map's reservoir panel.
+- Levels job: the Miño-Sil source failed with `PKIX path building failed` since the site moved to an FNMT certificate chain; the FNMT root (from FNMT's website) is now trusted for that source only.
+- Levels job: ACA stations published as `Central - CHS... <name>` are matched again (Sant Pons failed the job two days running), one station without reading is a warning instead of a failed source, and the Guadalquivir pages are retried after a transient 404.
+- App: the water palette is the default colour theme. Whoever chose a palette in Settings keeps it; whoever never chose one sees water instead of night blue. The night blue option no longer says "(InfoSpot)".
+
+## 0.10.0-beta.36 - 2026-11-26
+
+- Website, test build: estimated depth for 13 of the reservoirs on trial (Itoiz, Alqueva, Odelouca and Ribeiradio from terrain measured before they were filled; Cenajo, Fuensanta, Barasona, Torre de Abrahán, Mediano, Talave, Cuerda del Pozo, Peñarroya and Santillana from satellite waterlines), each checked against its official full level, its capacity and Sentinel-2 waterlines it was not built from.
+- Website: the reservoir cards say the region and that the second name is the basin ("Castilla y León · cuenca Miño-Sil"), and the date of each level.
+- Map: the speed is steady and no longer stays at zero at boat speeds. It was each second's reading, hidden whenever it was below the uncertainty the phone reports (many phones give 1-2 m/s, up to about 5 km/h); now it is the median over the last 6 seconds, as on the website, and slow speeds are shown as they are.
+- Website: the reservoir search ignores accents ("barcena" finds Bárcena).
+- Website and app: Mequinenza's name is on its dam (it was 31 km away, near Caspe).
+- Levels: the Portuguese bulletin's reader takes only table rows (a chart's axis could pass for a level of 0.001 hm³), and one unknown id no longer drops the whole Spanish weekly bulletin.
+
 ## 0.10.0-beta.35 - 2026-11-12
 
 - Website and app: a shared spot's link now carries the spot after `#` (`infospot.es/spot.html#lat=...`), which browsers never send to a server; links shared before still open. The spot page sends nothing and passes no address to other sites.
-- Website and app: licence notices in the form each licence asks for. IGN products read "PNOA máxima actualidad CC-BY 4.0 scne.es", "PNOA <year> CC-BY 4.0 scne.es", "Orto-AMS 1956-1957 CC-BY 4.0 ejercito.defensa.gob.es", "IGN Base CC-BY 4.0 scne.es" and so on; the DGT's photos say CC BY 4.0 and modified; the estimated depth layer shows "Obra derivada de MDT05-cob1 2008-2015 CC-BY 4.0 scne.es" (and PNOA 2011 for Belesar), the Copernicus Sentinel and Landsat notices, and, for Baixo Sabor, the Copernicus WorldDEM-30 notice. Credits show in one line when the map opens and fold to the "i" when the map is moved. The credits list the Terrain Tiles sources and the ODbL notice for the reservoir outlines file, now offered at `infospot.es/app/data/reservoir_outlines.json`.
+- Website and app: licence notices in the form each licence asks for. IGN products read "PNOA máxima actualidad CC-BY 4.0 scne.es", "PNOA <year> CC-BY 4.0 scne.es", "Orto-AMS 1956-1957 CC-BY 4.0 ejercito.defensa.gob.es", "IGN Base CC-BY 4.0 scne.es" and so on; the DGT's photos say CC BY 4.0 and modified; the estimated depth layer shows "Obra derivada de MDT05-cob1 2008-2015 CC-BY 4.0 scne.es" (and PNOA 2011 for Belesar), the Copernicus Sentinel and Landsat notices, and, for Baixo Sabor, the Copernicus WorldDEM-30 notice. Credits show in a few small lines when the map opens (the rest one tap away) and fold to the "i" when the map is moved. The credits list the Terrain Tiles sources and the ODbL notice for the reservoir outlines file, now offered at `infospot.es/app/data/reservoir_outlines.json`.
 - Privacy policies: rewritten to follow GDPR article 13 (controller, purposes and legal bases, recipients and transfers, retention, rights, complaint to the AEPD, children, automated decisions), with every host the app and the website contact and every item the browser keeps. The wrong statement about the hash key is gone.
 - Terms of use: a legal notice section (linked from the footers), corrections to what was no longer true (the estimated depth has been checked against measured depths at two points of Belesar) and to the database-right wording, the licences list, and a consumer-law clause.
 - App and website: the "estimated depth not yet checked against measured depths" notices now say it has been checked at two points of Belesar only.

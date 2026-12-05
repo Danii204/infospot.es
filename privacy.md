@@ -5,7 +5,7 @@ title: InfoSpot privacy
 
 # InfoSpot privacy
 
-Last updated: 2026-11-12.
+Last updated: 2026-12-01.
 
 **Summary: the app and the website keep your spots, tracks, photos and settings on your device. The
 author receives personal data only if you write to him (for example a depth report or a problem
@@ -98,7 +98,8 @@ treats as exempt from consent.
 **The depth server and the map storage.** The estimated depth is served by InfoSpot's depth server
 (`infospot.infospot-worker.workers.dev`, on Cloudflare Workers; Cloudflare acts as processor): the
 web app asks it for the depth at a point you tap or where you are, and the app downloads from it a reservoir's depth map the first time it shows it. The map pictures of the depth and
-the copies of the DGT's orthophotos come from InfoSpot's map storage at `mapas.infospot.es`
+the copies of the DGT's orthophotos (and, on the website's test build, of the IGN's maps and photos
+around some Spanish reservoirs) come from InfoSpot's map storage at `mapas.infospot.es`
 (Cloudflare R2), which keeps no record of who asks for them. To protect the depth maps from bulk
 copying (see the [terms of use](https://infospot.es/terms/)), the depth server limits how many
 requests each visitor makes and records each request's type and reservoir together with a code made
@@ -130,7 +131,7 @@ against the code of the app and the website on 2026-11-12.
 | --- | --- | --- | --- | --- |
 | `infospot.es`, `danii204.github.io` | GitHub (GitHub Pages) | The website, the levels file, the spot page, the wind and rain maps | yes | yes |
 | `infospot.infospot-worker.workers.dev` | Cloudflare (processor for InfoSpot) | Depth at a point, the depth map of a reservoir the first time it is shown (app), visit count | yes | yes |
-| `mapas.infospot.es` | Cloudflare R2 (processor for InfoSpot) | Depth map pictures, copies of the DGT orthophotos | yes | yes |
+| `mapas.infospot.es` | Cloudflare R2 (processor for InfoSpot) | Depth map pictures, copies of the DGT orthophotos and (test build) of the IGN's imagery around some reservoirs | yes | yes |
 | `www.ign.es` | Instituto Geográfico Nacional (Spain) | Orthophoto, base maps, historical photos | yes | yes |
 | `cartografia.dgterritorio.gov.pt` | Direção-Geral do Território (Portugal) | Orthophotos of Portugal beyond InfoSpot's copy | yes | yes |
 | `tiles.maps.eox.at` | EOX IT Services GmbH (Austria) | Satellite image of Portugal from afar | yes | yes |

@@ -6,7 +6,7 @@ lang: es
 
 # Privacidad de InfoSpot
 
-Última actualización: 2026-11-12.
+Última actualización: 2026-12-01.
 
 **Resumen: la app y la web guardan tus puntos, tracks, fotos y ajustes en tu dispositivo. El autor
 solo recibe datos personales si le escribes (por ejemplo, un informe de profundidad o de un fallo), y
@@ -101,7 +101,8 @@ la AEPD sobre herramientas de medición de audiencia (2024) considera exenta de 
 **El servidor de profundidad y el almacén de mapas.** La profundidad estimada la sirve el servidor de
 profundidad de InfoSpot (`infospot.infospot-worker.workers.dev`, en Cloudflare Workers; Cloudflare
 actúa como encargado del tratamiento): la app web le pide la profundidad en un punto que tocas o
-donde estás, y la app le descarga el mapa de profundidad de un embalse la primera vez que lo muestra. Las imágenes de la profundidad y las copias de las ortofotos de la DGT salen del
+donde estás, y la app le descarga el mapa de profundidad de un embalse la primera vez que lo muestra. Las imágenes de la profundidad y las copias de las ortofotos de la DGT (y, en la versión de prueba de la web, de los mapas y fotos del
+IGN alrededor de algunos embalses españoles) salen del
 almacén de mapas de InfoSpot en `mapas.infospot.es` (Cloudflare R2), que no registra quién las pide.
 Para proteger los mapas de profundidad de la copia masiva (ver las [condiciones de
 uso](https://infospot.es/condiciones/)), el servidor de profundidad limita cuántas peticiones hace
@@ -134,7 +135,7 @@ recibe nada de ello. Comprobado en el código de la app y de la web el 2026-11-1
 | --- | --- | --- | --- | --- |
 | `infospot.es`, `danii204.github.io` | GitHub (GitHub Pages) | La web, el fichero de niveles, la página de un punto, los mapas de viento y lluvia | sí | sí |
 | `infospot.infospot-worker.workers.dev` | Cloudflare (encargado de InfoSpot) | Profundidad en un punto, el mapa de profundidad de un embalse la primera vez que se muestra (app), recuento de visitas | sí | sí |
-| `mapas.infospot.es` | Cloudflare R2 (encargado de InfoSpot) | Imágenes de la profundidad, copias de las ortofotos de la DGT | sí | sí |
+| `mapas.infospot.es` | Cloudflare R2 (encargado de InfoSpot) | Imágenes de la profundidad, copias de las ortofotos de la DGT y (versión de prueba) de las imágenes del IGN alrededor de algunos embalses | sí | sí |
 | `www.ign.es` | Instituto Geográfico Nacional (España) | Ortofoto, mapas base, fotos históricas | sí | sí |
 | `cartografia.dgterritorio.gov.pt` | Direção-Geral do Território (Portugal) | Ortofotos de Portugal más allá de la copia de InfoSpot | sí | sí |
 | `tiles.maps.eox.at` | EOX IT Services GmbH (Austria) | Imagen de satélite de Portugal de lejos | sí | sí |

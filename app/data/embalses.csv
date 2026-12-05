@@ -55,3 +55,36 @@ id;slug;nombre;capacidad_hm3;cuenca;tiempo_real;comunidad;miteco;saih
 462;yeguas;Yeguas;229;Guadalquivir;1;1-andalucia;348;guadalquivir:E26
 445;san-rafael-de-navallana;San Rafael de Navallana;160;Guadalquivir;1;1-andalucia;267;guadalquivir:E30
 90001;baixo-sabor;Baixo Sabor;1095;Douro;0;pt-apa;;
+80254;riano;Riaño;641;Duero;1;9-castilla-y-leon;254;duero:E2032
+80036;la-baells;La Baells;109;Cataluña Interna;1;10-cataluna;36;aca:Embassament de la Baells (Cercs)
+80053;boadella;Boadella;61;Cataluña Interna;1;10-cataluna;53;aca:Embassament de Darnius Boadella (Darnius)
+80116;cuerda-del-pozo;Cuerda del Pozo;249;Duero;1;9-castilla-y-leon;116;duero:E2001
+80199;mediano;Mediano;435;Ebro;0;2-aragon;199;
+80151;el-grado;El Grado;400;Ebro;0;2-aragon;151;
+80094;cenajo;Cenajo;437;Segura;0;14-region-de-murcia;94;
+80143;fuensanta;Fuensanta;210;Segura;0;8-castilla-la-mancha;143;
+80072;camarillas;Camarillas;36;Segura;0;8-castilla-la-mancha;72;
+80349;yesa;Yesa;447;Ebro;0;15-navarra;349;
+80283;santa-ana;Santa Ana;237;Ebro;0;2-aragon;283;
+80304;talave;Talave;35;Segura;0;8-castilla-la-mancha;304;
+80054;bolarque;Bolarque;31;Tajo;0;8-castilla-la-mancha;54;
+80280;sant-pons;Sant Pons;24;Cataluña Interna;1;10-cataluna;280;aca:Embassament de Sant Ponç (Clariana de Cardener)
+80317;la-tranquera;La Tranquera;82;Ebro;0;2-aragon;317;
+80078;canelles;Canelles;679;Ebro;0;2-aragon;78;
+80038;barasona;Barasona;85;Ebro;0;2-aragon;38;
+80361;itoiz;Itoiz;417;Ebro;0;15-navarra;361;
+80225;penarroya;Peñarroya;51;Guadiana;0;8-castilla-la-mancha;225;
+80311;torre-de-abrahan;Torre de Abrahán;183;Guadiana;0;8-castilla-la-mancha;311;
+80146;gasset;Gasset;39;Guadiana;0;8-castilla-la-mancha;146;
+80338;el-vicario;El Vicario;32;Guadiana;0;8-castilla-la-mancha;338;
+80334;vega-del-jabalon;Vega del Jabalón;34;Guadiana;0;8-castilla-la-mancha;334;
+80209;navalcan;Navalcán;34;Tajo;0;8-castilla-la-mancha;209;
+80307;terradets;Terradets;33;Ebro;0;10-cataluna;307;
+80318;tremp-talarn;Tremp-Talarn;227;Ebro;0;10-cataluna;318;
+80270;salime;Salime;238;Cantábrico Occidental;0;3-asturias;270;
+80042;barrios-de-luna;Barrios de Luna;311;Duero;1;9-castilla-y-leon;42;duero:E2026
+80261;rosarito;Rosarito;82;Tajo;0;9-castilla-y-leon;261;
+80084;castrejon;Castrejón;44;Tajo;0;8-castilla-la-mancha;84;
+80137;finisterre;Finisterre;133;Tajo;0;8-castilla-la-mancha;137;
+80322;urkulu;Urkulu;10;País Vasco Interna;0;5-pais-vasco;322;
+80092;cedillo;Cedillo;260;Tajo;0;11-extremadura;92;

@@ -74,7 +74,7 @@ licences; these terms do not change those licences. The app shows the same list 
 - Orthophotos of Portugal: © Direção-Geral do Território, CC BY 4.0; InfoSpot's copy is cut and
   recompressed. Satellite image of Portugal from afar: "Sentinel-2 cloudless - https://s2maps.eu by
   EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016)", CC BY 4.0.
-- Reservoir outlines: © OpenStreetMap contributors, Open Database License (ODbL) 1.0
+- Reservoir outlines and the municipality names of some reservoirs: © OpenStreetMap contributors, Open Database License (ODbL) 1.0
   (https://opendatacommons.org/licenses/odbl/1-0/). The outlines file InfoSpot derives from them is
   a database under the ODbL, available at https://infospot.es/app/data/reservoir_outlines.json; the
   depth maps only use it to cut their area.
