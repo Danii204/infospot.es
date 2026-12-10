@@ -88,6 +88,8 @@ id;slug;nombre;capacidad_hm3;cuenca;tiempo_real;comunidad;miteco;saih
 80137;finisterre;Finisterre;133;Tajo;0;8-castilla-la-mancha;137;
 80322;urkulu;Urkulu;10;País Vasco Interna;0;5-pais-vasco;322;
 80092;cedillo;Cedillo;260;Tajo;0;11-extremadura;92;
+80107;las-conchas;Las Conchas;80;Miño-Sil;0;12-galicia;107;
+80269;salas;Salas;87;Miño-Sil;0;12-galicia;269;
 90002;alqueva;Alqueva;4150;Guadiana;0;pt-apa;;
 90003;santa-clara;Santa Clara;485;Mira;0;pt-apa;;
 90004;castelo-de-bode;Castelo de Bode;1095;Tejo;0;pt-apa;;
